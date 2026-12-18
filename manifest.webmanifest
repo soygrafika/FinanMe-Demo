@@ -1,11 +1,11 @@
 {
-  "name": "Lemoney — Finanzas personales sin estrés",
+  "name": "Lemoney — Tus finanzas en calma",
   "short_name": "Lemoney",
-  "description": "Organiza tus cuentas, cofres, presupuestos y períodos en COP con tranquilidad y claridad.",
+  "description": "Organiza tus cuentas, ahorros en custodia, tu plan y tus ciclos en COP con calma y claridad.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#F7F5FF",
-  "theme_color": "#6342FF",
+  "background_color": "#F5FAF7",
+  "theme_color": "#2F7D5E",
   "lang": "es-CO",
   "icons": [
     {
