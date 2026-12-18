@@ -1,7 +1,7 @@
 {
   "name": "FinanMe — Finanzas personales sin estrés",
   "short_name": "FinanMe",
-  "description": "Organiza tus cuentas, presupuestos, reservas y períodos en COP con tranquilidad y claridad.",
+  "description": "Organiza tus cuentas, cofres, presupuestos y períodos en COP con tranquilidad y claridad.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#F7F5FF",
