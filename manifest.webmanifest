@@ -1,6 +1,6 @@
 {
-  "name": "FinanMe — Finanzas personales sin estrés",
-  "short_name": "FinanMe",
+  "name": "Lemoney — Finanzas personales sin estrés",
+  "short_name": "Lemoney",
   "description": "Organiza tus cuentas, cofres, presupuestos y períodos en COP con tranquilidad y claridad.",
   "start_url": "./",
   "display": "standalone",
